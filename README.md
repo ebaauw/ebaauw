@@ -21,26 +21,11 @@ Philips Hue Bridge _(using API v2)_ | [`homebridge-hue2`](https://github.com/eba
 Apple Music | [`homebridge-music`](https://github.com/ebaauw/homebridge-music) | | Active
 Nuki Bridge | [`homebridge-nb`](https://github.com/ebaauw/homebridge-nb) | [`hb-nb-tools`](https://github.com/ebaauw/hb-nb-tools) | Active
 OpenTherm Gateway | [`homebridge-otgw`](https://github.com/ebaauw/homebridge-otgw) | | Active
-DMSR End-Consumer (P1) Interface | [`homebridge-p1`](https://github.com/ebaauw/homebridge-p1) | [`hb-p1-tools`](https://github.com/ebaauw/hb-p1-tools) | Active
+DSMR End-Consumer (P1) Interface | [`homebridge-p1`](https://github.com/ebaauw/homebridge-p1) | [`hb-p1-tools`](https://github.com/ebaauw/hb-p1-tools) | Active
 Raspberry Pi | [`homebridge-rpi`](https://github.com/ebaauw/homebridge-rpi) | [`hb-rpi-tools`](https://github.com/ebaauw/hb-rpi-tools) | Active
-Soma Connect | [`homebridge-sc`](https://github.com/ebaauw/homebridge-sc) | | Archived
-Soma Shade and Soma Tilt | [`homebridge-soma`](https://github.com/ebaauw/homebridge-soma) | | Archived
+~~Soma Connect~~ | ~~[`homebridge-sc`](https://github.com/ebaauw/homebridge-sc)~~ | | Archived
+~~Soma Shade and Soma Tilt~~ | ~~[`homebridge-soma`](https://github.com/ebaauw/homebridge-soma)~~ | | Archived
 Network UPS Tools | [`homebridge-ups`](https://github.com/ebaauw/homebridge-ups) | | Active
 Velux Integra KLF 200 Gateway | [`homebridge-velux`](https://github.com/ebaauw/homebridge-velux) | [`hb-velux-tools`](https://github.com/ebaauw/hb-velux-tools) | Active
 Virtual Weather Station | [`homebridge-ws`](https://github.com/ebaauw/homebridge-ws) | | Active
 Sonos ZonePlayer | [`homebridge-zp`](https://github.com/ebaauw/homebridge-zp) | [`hb-zp-tools`](https://github.com/ebaauw/hb-zp-tools) | Active
-
-<!--
-**ebaauw/ebaauw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
