@@ -16,7 +16,8 @@ My home automation has manual overrides, in case the automation fails or turns a
 Devices | Plugin | Tools | Status
 -- | -- | -- | --
 deCONZ Gateway | [`homebridge-deconz`](https://github.com/ebaauw/homebridge-deconz) | [`hb-deconz-tools`](https://github.com/ebaauw/hb-deconz-tools) | Active
-Philips Hue Bridge | [`homebridge-hue`](https://github.com/ebaauw/homebridge-hue) _(using API v1)_<br>[`homebridge-hue2`](https://github.com/ebaauw/homebridge-hue2) _(using API v2)_ | [`hb-hue-tools`](https://github.com/ebaauw/hb-hue-tools) | Maintenance<br>Work in Progress
+Philips Hue Bridge _(using API v1)_ | [`homebridge-hue`](https://github.com/ebaauw/homebridge-hue) | [`hb-hue-tools`](https://github.com/ebaauw/hb-hue-tools) | Maintenance
+Philips Hue Bridge _(using API v2)_ | [`homebridge-hue2`](https://github.com/ebaauw/homebridge-hue2) | [`hb-hue-tools`](https://github.com/ebaauw/hb-hue-tools) | Work in Progress
 Apple Music | [`homebridge-music`](https://github.com/ebaauw/homebridge-music) | | Active
 Nuki Bridge | [`homebridge-nb`](https://github.com/ebaauw/homebridge-nb) | [`hb-nb-tools`](https://github.com/ebaauw/hb-nb-tools) | Active
 OpenTherm Gateway | [`homebridge-otgw`](https://github.com/ebaauw/homebridge-otgw) | | Active
